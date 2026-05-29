@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unpairedregression"
+version = "0.0.0"
+description = "Unpaired IV regression experiments"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = [
+    "unpaired_iv",
+    "unpaired_iv.estimators",
+    "unpaired_iv_experiments",
+    "unpaired_iv_experiments.plotting",
+]
+
